@@ -1,0 +1,18 @@
+{
+  "name": "@arythmatic/icons",
+  "version": "1.0.0",
+  "description": "Arythmatic's own UI and space icons: SVG source, a JSON manifest and React Native path modules.",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "files": ["svg", "meta.json", "dist"],
+  "exports": {
+    "./icons.json": "./dist/icons.json",
+    "./react-native/uiPaths": "./dist/react-native/uiPaths.ts",
+    "./react-native/spaceIcons": "./dist/react-native/spaceIcons.ts",
+    "./svg/*": "./svg/*"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}

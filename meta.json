@@ -1,0 +1,146 @@
+{
+  "ui": {
+    "aliases": {
+      "CheckSquare": "SquareCheck",
+      "Home": "House",
+      "MoreHorizontal": "Ellipsis"
+    }
+  },
+  "space": [
+    {
+      "key": "notebook",
+      "label": "Notebook",
+      "group": "Personal"
+    },
+    {
+      "key": "journal",
+      "label": "Journal",
+      "group": "Personal"
+    },
+    {
+      "key": "ideas",
+      "label": "Ideas",
+      "group": "Personal"
+    },
+    {
+      "key": "checklist",
+      "label": "Checklist",
+      "group": "Personal"
+    },
+    {
+      "key": "heart",
+      "label": "Wellbeing",
+      "group": "Personal"
+    },
+    {
+      "key": "lock",
+      "label": "Private",
+      "group": "Personal"
+    },
+    {
+      "key": "cap",
+      "label": "Course",
+      "group": "Learning"
+    },
+    {
+      "key": "books",
+      "label": "Reading",
+      "group": "Learning"
+    },
+    {
+      "key": "cards",
+      "label": "Flashcards",
+      "group": "Learning"
+    },
+    {
+      "key": "brain",
+      "label": "Thinking",
+      "group": "Learning"
+    },
+    {
+      "key": "flask",
+      "label": "Research",
+      "group": "Learning"
+    },
+    {
+      "key": "code",
+      "label": "Code",
+      "group": "Learning"
+    },
+    {
+      "key": "briefcase",
+      "label": "Work",
+      "group": "Team & work"
+    },
+    {
+      "key": "team",
+      "label": "Team",
+      "group": "Team & work"
+    },
+    {
+      "key": "target",
+      "label": "Goals",
+      "group": "Team & work"
+    },
+    {
+      "key": "rocket",
+      "label": "Launch",
+      "group": "Team & work"
+    },
+    {
+      "key": "chart",
+      "label": "Metrics",
+      "group": "Team & work"
+    },
+    {
+      "key": "megaphone",
+      "label": "Marketing",
+      "group": "Team & work"
+    },
+    {
+      "key": "palette",
+      "label": "Design",
+      "group": "Creative & life"
+    },
+    {
+      "key": "camera",
+      "label": "Photos",
+      "group": "Creative & life"
+    },
+    {
+      "key": "music",
+      "label": "Music",
+      "group": "Creative & life"
+    },
+    {
+      "key": "plane",
+      "label": "Travel",
+      "group": "Creative & life"
+    },
+    {
+      "key": "home",
+      "label": "Home",
+      "group": "Creative & life"
+    },
+    {
+      "key": "leaf",
+      "label": "Growth",
+      "group": "Creative & life"
+    },
+    {
+      "key": "spark",
+      "label": "AI space",
+      "group": "Arythmatic"
+    },
+    {
+      "key": "mark",
+      "label": "Default (A)",
+      "group": "Arythmatic"
+    },
+    {
+      "key": "meeting",
+      "label": "Meeting notes",
+      "group": "Arythmatic"
+    }
+  ]
+}
