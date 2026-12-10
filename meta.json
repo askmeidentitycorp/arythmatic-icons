@@ -18,7 +18,8 @@
       "KanbanSquare": "Columns3",
       "CircleCheck": "CheckCircle2",
       "CodeXml": "Code",
-      "Expand": "Maximize"
+      "Expand": "Maximize",
+      "UserRound": "User"
     }
   },
   "space": [
