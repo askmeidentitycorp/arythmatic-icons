@@ -1,6 +1,6 @@
 {
   "name": "@arythmatic/icons",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Arythmatic's own UI and space icons: SVG source, a JSON manifest and React Native path modules.",
   "private": true,
   "license": "UNLICENSED",
