@@ -3,7 +3,22 @@
     "aliases": {
       "CheckSquare": "SquareCheck",
       "Home": "House",
-      "MoreHorizontal": "Ellipsis"
+      "MoreHorizontal": "Ellipsis",
+      "Unlock": "LockOpen",
+      "ImageIcon": "Image",
+      "CheckCircle": "CheckCircle2",
+      "Columns": "Columns2",
+      "Code2": "Code",
+      "Link2": "Link",
+      "Table2": "Table",
+      "UsersRound": "Users",
+      "MessageCircle": "MessageSquare",
+      "Pencil": "PenLine",
+      "ListTodo": "ListChecks",
+      "KanbanSquare": "Columns3",
+      "CircleCheck": "CheckCircle2",
+      "CodeXml": "Code",
+      "Expand": "Maximize"
     }
   },
   "space": [
