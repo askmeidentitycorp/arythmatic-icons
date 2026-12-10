@@ -32,7 +32,7 @@ Install it as a git dependency, pinned to a tag:
 npm install github:askmeidentitycorp/arythmatic-icons#v1.0.0
 ```
 
-Then import `@arythmatic/icons/icons.json`, `@arythmatic/icons/react-native/uiPaths` or `@arythmatic/icons/svg/ui/Bell.svg`. The repo is private, so CI needs read access to it, such as a deploy key or a token with `repo` read.
+Then import `@arythmatic/icons/icons.json`, `@arythmatic/icons/react-native/uiPaths` or `@arythmatic/icons/svg/ui/Bell.svg`. The repo is public, so no token or deploy key is needed, locally or in CI.
 
 UI icon names match lucide's (`ChevronLeft`, `Trash2`, `Share2` and so on), so swapping an app over from lucide is mostly a change of imports. `meta.json` lists the aliases, such as `Home` for `House` and `MoreHorizontal` for `Ellipsis`.
 
