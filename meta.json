@@ -19,7 +19,10 @@
       "CircleCheck": "CheckCircle2",
       "CodeXml": "Code",
       "Expand": "Maximize",
-      "UserRound": "User"
+      "UserRound": "User",
+      "MoreVertical": "EllipsisVertical",
+      "StopCircle": "CircleStop",
+      "BarChart": "BarChart3"
     }
   },
   "space": [
