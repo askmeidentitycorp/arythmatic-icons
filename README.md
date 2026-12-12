@@ -2,7 +2,7 @@
 
 Arythmatic's own icon set, shared by every app: Notes (web and mobile), CRM, LMS, Meetings and the rest.
 
-- **UI icons** (`svg/ui/`, 202): every control in an app, such as navigation, actions, editor tools and status. They are one colour and take the text colour.
+- **UI icons** (`svg/ui/`, 212): every control in an app, such as navigation, actions, editor tools and status. They are one colour and take the text colour.
 - **Space icons** (`svg/space/`, 27): what a user picks for a space or workspace. The line takes the space's tint, with one amber detail.
 
 Open `dist/preview.html` in a browser to see them all.
@@ -29,7 +29,7 @@ Follow these when adding or changing an icon:
 Install it as a git dependency, pinned to a tag:
 
 ```bash
-npm install github:askmeidentitycorp/arythmatic-icons#v1.4.0
+npm install github:askmeidentitycorp/arythmatic-icons#v1.5.0
 ```
 
 Then import `@arythmatic/icons/icons.json`, `@arythmatic/icons/react-native/uiPaths` or `@arythmatic/icons/svg/ui/Bell.svg`. The repo is public, so no token or deploy key is needed, locally or in CI.
