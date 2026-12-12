@@ -22,7 +22,11 @@
       "UserRound": "User",
       "MoreVertical": "EllipsisVertical",
       "StopCircle": "CircleStop",
-      "BarChart": "BarChart3"
+      "BarChart": "BarChart3",
+      "PictureInPicture": "PictureInPicture2",
+      "ScreenShare": "MonitorUp",
+      "ScreenShareOff": "MonitorOff",
+      "Subtitles": "Captions"
     }
   },
   "space": [
