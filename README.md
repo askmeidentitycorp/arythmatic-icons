@@ -2,7 +2,7 @@
 
 Arythmatic's own icon set, shared by every app: Notes (web and mobile), CRM, LMS, Meetings and the rest.
 
-- **UI icons** (`svg/ui/`, 212): every control in an app, such as navigation, actions, editor tools and status. They are one colour and take the text colour.
+- **UI icons** (`svg/ui/`, 220): every control in an app, such as navigation, actions, editor tools and status. They are one colour and take the text colour.
 - **Space icons** (`svg/space/`, 27): what a user picks for a space or workspace. The line takes the space's tint, with one amber detail.
 
 Open `dist/preview.html` in a browser to see them all.
