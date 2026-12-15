@@ -26,7 +26,19 @@
       "PictureInPicture": "PictureInPicture2",
       "ScreenShare": "MonitorUp",
       "ScreenShareOff": "MonitorOff",
-      "Subtitles": "Captions"
+      "Subtitles": "Captions",
+      "Loader": "Loader2",
+      "LoaderCircle": "Loader2",
+      "Maximize2": "Maximize",
+      "Minimize": "Minimize2",
+      "BarChart2": "BarChart3",
+      "Users2": "Users",
+      "Award": "Medal",
+      "BookText": "BookOpen",
+      "Twitter": "XLogo",
+      "CloudSync": "RefreshCw",
+      "Edit2": "PenLine",
+      "Building": "Building2"
     }
   },
   "space": [
