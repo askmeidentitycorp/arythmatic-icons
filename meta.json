@@ -38,7 +38,14 @@
       "Twitter": "XLogo",
       "CloudSync": "RefreshCw",
       "Edit2": "PenLine",
-      "Building": "Building2"
+      "Building": "Building2",
+      "ArrowLeftRight": "ArrowRightLeft",
+      "Cable": "Plug",
+      "Chrome": "AppWindow",
+      "Edit": "PenLine",
+      "Globe2": "Globe",
+      "KeyRound": "Key",
+      "Settings2": "Settings"
     }
   },
   "space": [
